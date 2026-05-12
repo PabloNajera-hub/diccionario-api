@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile *)",
+      "Bash(where mvn *)",
+      "Read(//c/Users/pjose/**)",
+      "Bash(\"/c/Users/pjose/AppData/Roaming/JetBrains/IntelliJIdea2025.3/plugins/maven/lib/maven3/bin/mvn\" compile *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\pjose\\\\OneDrive\\\\Desktop\\\\diccionario-api\" -Recurse -Force)",
+      "Bash(Sort-Object FullName)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\pjose\\\\OneDrive\\\\Desktop\\\\diccionario-api\" -Recurse -Force | Sort-Object FullName | ForEach-Object { $_.FullName })",
+      "PowerShell(Get-Command *)",
+      "PowerShell(winget install *)"
+    ]
+  }
+}
